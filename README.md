@@ -50,17 +50,17 @@ Each season is tagged with an **era phase** — Foundation (2008–09), Ascensio
 One dashboard, three charts, stacked to tell the story top to bottom.
 
 ### 28-3
-![28-3](screenshots/28-3_dashboard.jpg)
+![28-3](screenshots/28-3_dashboard.png)
 
 Cumulative score by quarter for Super Bowl LI. The Falcons line shoots up early and then goes flat — that plateau at 28 points *is* the collapse. New England's line keeps climbing until it crosses over in overtime. An annotation on the chart calls out the real 28-3 moment versus what the quarter-end data shows.
 
 ### The Arc
-![The Arc](screenshots/the_arc_dashboard.jpg)
+![The Arc](screenshots/the_arc_dashboard.png)
 
 Point differential by season, colored by era phase. Eighty-five wins and fifty-nine losses across nine seasons, with two distinct peaks (2010 at +126, 2016 at +134) bracketing the 2013–14 Freefall (a combined –126). The 2016 bar is the tallest on the chart — the best point differential of the entire era, in the same season it all fell apart in February.
 
 ### Playoff Heartbreaks
-![Playoff Heartbreaks](screenshots/playoff_heartbreaks_dashboard.jpg)
+![Playoff Heartbreaks](screenshots/playoff_heartbreaks_dashboard.png)
 
 All eight playoff games from 2008–2016, margin of victory or defeat. Three losses in the negative double digits (including a 48–21 blowout in the 2010 Divisional round), followed by three straight wins to close out 2016 before the Super Bowl loss on the far right — shown in dark grey to set it apart from the red-and-grey win/loss pattern everywhere else.
 
